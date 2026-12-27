@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/README.md
+!/build.py
+!/glossary.tsv
+!/ui.json
+!/zh-CN.json
